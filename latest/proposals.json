@@ -1076,6 +1076,40 @@
     "updated_at": "2026-10-13T10:56:38.126+00:00"
   },
   {
+    "id": "cardamon-jgq03l",
+    "data": {
+      "id": "cardamon-jgq03l",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Cardamon Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think Cardamon should be in the room. \n\nTo kick-start our conversation, we have outlined a few ways you can get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Enterprise Tech & AI",
+      "company": "Cardamon",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796308006262-32693_cardamonlimited_678569.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796308010517,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "new-1793618931278",
+        "new-1786369501416",
+        "dinner",
+        "lunch"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Lead generation",
+        "Brand awareness",
+        "Product demonstration"
+      ],
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-03T14:26:50.517+00:00"
+  },
+  {
     "id": "checkout-com-q6ofqb",
     "data": {
       "id": "checkout-com-q6ofqb",
@@ -2141,6 +2175,40 @@
     "updated_at": "2026-11-02T12:06:51.694+00:00"
   },
   {
+    "id": "mcgill-and-partners-j4qz32",
+    "data": {
+      "id": "mcgill-and-partners-j4qz32",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear McGill and Partners, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think McGill and Partners should be in the room. \n\nTo kick-start our conversation, we have outlined a few ways you can get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Insurance",
+      "company": "McGill and Partners",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796308218780-logo-white.92a8a09.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796308262190,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "new-1793618931278",
+        "new-1786369501416",
+        "dinner",
+        "lunch"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Lead generation",
+        "Brand awareness",
+        "Product demonstration"
+      ],
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-03T14:31:02.191+00:00"
+  },
+  {
     "id": "mckinsey-company-03avp0",
     "data": {
       "id": "mckinsey-company-03avp0",
@@ -2604,6 +2672,36 @@
     "updated_at": "2026-10-14T15:50:24.013+00:00"
   },
   {
+    "id": "oxbow-partners-z0769t",
+    "data": {
+      "id": "oxbow-partners-z0769t",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Oxbow Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think Oxbow should be in the room. \n\nTo kick-start our conversation, we have outlined a few ways you can get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Management Consultancy",
+      "company": "Oxbow Partners",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796309054350-OXBOW.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796309141542,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "dinner",
+        "lunch",
+        "new-1784129045565"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building"
+      ],
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-03T14:45:41.542+00:00"
+  },
+  {
     "id": "oxera-493e9t",
     "data": {
       "id": "oxera-493e9t",
@@ -2941,6 +3039,40 @@
       "hideCatalogue": false
     },
     "updated_at": "2026-10-08T13:06:29.209+00:00"
+  },
+  {
+    "id": "sedgwick-6mp8ad",
+    "data": {
+      "id": "sedgwick-6mp8ad",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Sedgwick Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think Sedgwick should be in the room. \n\nTo kick-start our conversation, we have outlined a few ways you can get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Insurance",
+      "company": "Sedgwick",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796308342152-SEDGWICK.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796308424251,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "new-1793618931278",
+        "new-1786369501416",
+        "dinner",
+        "lunch"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Lead generation",
+        "Brand awareness",
+        "Product demonstration"
+      ],
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-03T14:33:44.251+00:00"
   },
   {
     "id": "simpson-thacher-bartlett-xnp2do",
