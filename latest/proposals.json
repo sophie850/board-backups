@@ -2782,6 +2782,40 @@
     "updated_at": "2026-10-29T16:33:58.4+00:00"
   },
   {
+    "id": "perk-6w2i97",
+    "data": {
+      "id": "perk-6w2i97",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Perk Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think Perk should be in the room. \n\nBeyond Flick's speaking role, we have outlined a few meaningful ways you can connect with our audience. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Enterprise Tech & AI",
+      "company": "Perk",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796406870014-Perk_-Company-_Logo.svg.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796407008118,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "dinner",
+        "new-1793618931278"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Lead generation",
+        "Product demonstration",
+        "Brand awareness",
+        "Thought leadership"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-04T17:56:48.118+00:00"
+  },
+  {
     "id": "prodivi-mud9nh",
     "data": {
       "id": "prodivi-mud9nh",
