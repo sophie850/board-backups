@@ -1325,6 +1325,42 @@
     "updated_at": "2026-08-05T15:56:43.257+00:00"
   },
   {
+    "id": "deccan-ai-sk0yvy",
+    "data": {
+      "id": "deccan-ai-sk0yvy",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Deccan AI Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think Deccan AI should be in the room. \n\nTo kickstart our conversation, we have outlined a few meaningful ways you can connect with our audience. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Enterprise Tech & AI",
+      "company": "Deccan AI",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796756577735-Deccan_AI_Logo_002.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796756616129,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "dinner",
+        "new-1793618931278",
+        "new-1786369501416",
+        "lunch"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Brand awareness",
+        "Lead generation",
+        "Thought leadership",
+        "Product demonstration"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-08T19:03:36.129+00:00"
+  },
+  {
     "id": "deloitte-awygh2",
     "data": {
       "id": "deloitte-awygh2",
@@ -1708,6 +1744,41 @@
     "updated_at": "2026-07-15T13:50:04.373+00:00"
   },
   {
+    "id": "green-horizon-partners-fb6idv",
+    "data": {
+      "id": "green-horizon-partners-fb6idv",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear GHP Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think GHP should be in the room. \n\nTo kickstart our conversation, we have outlined a few meaningful ways you can connect with our audience. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Investment & M&A Advisory",
+      "company": "Green Horizon Partners",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796758369651-GHP-long-02.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796758373440,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "dinner",
+        "new-1793618931278",
+        "new-1786369501416",
+        "lunch",
+        "new-1784129045565"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Brand awareness",
+        "Thought leadership"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-08T19:32:53.44+00:00"
+  },
+  {
     "id": "heidrick-struggles-mq0rqn",
     "data": {
       "id": "heidrick-struggles-mq0rqn",
@@ -1767,6 +1838,41 @@
       "hideCatalogue": false
     },
     "updated_at": "2026-11-17T10:03:21.917+00:00"
+  },
+  {
+    "id": "hit-job-agftu2",
+    "data": {
+      "id": "hit-job-agftu2",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear HIT | Job Team, \n\nWe're building a new landmark forum for the leaders and investors of Europe's fastest scaling private enterprises, and we think HIT | Job should be in the room. \n\nTo kickstart our conversation, we have outlined a few meaningful ways you can connect with our audience. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "",
+      "company": "HIT | Job",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796752165968-LOGO-HITJOB-2026-Menu-Sito-188x66-1.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1796752233999,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1784129511393",
+        "dinner",
+        "new-1793618931278",
+        "new-1786369501416",
+        "lunch"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Brand awareness",
+        "Lead generation",
+        "Thought leadership"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-08T17:50:33.999+00:00"
   },
   {
     "id": "howden-0j4nl3",
