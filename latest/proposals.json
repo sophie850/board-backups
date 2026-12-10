@@ -1033,12 +1033,15 @@
       "company": "Bravo Six",
       "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1796132524963-1793176513951.png",
       "manager": "The BOARD Team",
-      "savedAt": 1796132659742,
+      "savedAt": 1796833364557,
       "audience": "partner",
       "excluded": [],
       "featured": [
         "new-1784129511393",
-        "new-1793618931278"
+        "new-1793618931278",
+        "lunch",
+        "dinner",
+        "new-1786369501416"
       ],
       "videoUrl": "",
       "logoScale": 1.3,
@@ -1049,9 +1052,10 @@
         "Thought leadership",
         "Lead generation"
       ],
+      "typeDetails": false,
       "hideCatalogue": false
     },
-    "updated_at": "2026-12-01T13:44:19.742+00:00"
+    "updated_at": "2026-12-09T16:22:44.557+00:00"
   },
   {
     "id": "capital-com-3ceqeo",
