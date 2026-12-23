@@ -283,6 +283,42 @@
     "updated_at": "2026-11-17T13:46:06.793+00:00"
   },
   {
+    "id": "alpic-3gh1pf",
+    "data": {
+      "id": "alpic-3gh1pf",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear ALPIC team, \n\nWe're building a new landmark forum for European private enterprise, and we want ALPIC in the room. \n\nTo kickstart our conversation, please find some options below showcasing how you could get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Enterprise Tech & AI",
+      "company": "ALPIC",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1797957299801-YfyQgECCw2uZR7r2K1LFb2rIliM.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1797957363453,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1793618931278",
+        "new-1786369501416",
+        "new-1784129511393",
+        "lunch",
+        "dinner"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Thought leadership",
+        "Product demonstration",
+        "Lead generation",
+        "Brand awareness"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-22T16:36:03.453+00:00"
+  },
+  {
     "id": "alvarez-marsal-a2jboy",
     "data": {
       "id": "alvarez-marsal-a2jboy",
@@ -1247,6 +1283,41 @@
     "updated_at": "2026-10-13T10:04:40.674+00:00"
   },
   {
+    "id": "clear-junction-gnhqiv",
+    "data": {
+      "id": "clear-junction-gnhqiv",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Clear Junction team, \n\nWe're building a new landmark forum for European private enterprise, and we want Clear Junction in the room. \n\nTo kickstart our conversation, please find some options below showcasing how you can get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "",
+      "company": "Clear Junction",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1797943586978-cj-logo-bg-copy.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1797943657019,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1793618931278",
+        "new-1786369501416",
+        "new-1784129511393",
+        "lunch",
+        "dinner"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Thought leadership",
+        "Product demonstration",
+        "Lead generation"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-22T12:47:37.019+00:00"
+  },
+  {
     "id": "clifford-chance-cu3mz9",
     "data": {
       "id": "clifford-chance-cu3mz9",
@@ -2175,6 +2246,43 @@
       "hideCatalogue": false
     },
     "updated_at": "2026-12-16T19:38:08.122+00:00"
+  },
+  {
+    "id": "karmen-pgh6na",
+    "data": {
+      "id": "karmen-pgh6na",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear Karmen team, \n\nWe're building a new landmark forum for European private enterprise, and we want Karmen in the room. \n\nTo kickstart our conversation, please find some options below showcasing how you could get involved. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "",
+      "company": "Karmen",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1797959557605-Untitled-1.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1797959605785,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1793618931278",
+        "new-1786369501416",
+        "new-1784129511393",
+        "lunch",
+        "dinner",
+        "new-1784129045565"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Thought leadership",
+        "Product demonstration",
+        "Lead generation",
+        "Brand awareness"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-22T17:13:25.785+00:00"
   },
   {
     "id": "korn-ferry-auwgpc",
@@ -3988,6 +4096,42 @@
       "logoUrlOriginal": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1785502265411-Firm-logo.png"
     },
     "updated_at": "2026-08-03T14:57:02.656+00:00"
+  },
+  {
+    "id": "world-data-lab-jocxqv",
+    "data": {
+      "id": "world-data-lab-jocxqv",
+      "cta": "talk",
+      "mode": "brochure",
+      "intro": "Dear World Data Lab team, \n\nWe're building a new landmark forum for European private enterprise, and we're excited to have World Data Lab in the room. \n\nTo kickstart our conversation, please find some options below showcasing how we could build upon your current speaking role. Our hope is that once you have seen the conversations and connections BOARD creates, it will make sense to talk about a deeper partnership from 2028.\n\nLooking forward to exploring further,",
+      "sector": "Enterprise Tech & AI",
+      "company": "World Data Lab",
+      "logoUrl": "https://wqzbywvpwfwsvrvxrmnh.supabase.co/storage/v1/object/public/opportunity-photos/logos/1797953761837-wdl-header-logo.png",
+      "manager": "The BOARD Team",
+      "savedAt": 1797953917046,
+      "audience": "partner",
+      "excluded": [],
+      "featured": [
+        "new-1793618931278",
+        "new-1786369501416",
+        "new-1784129511393",
+        "lunch",
+        "dinner"
+      ],
+      "videoUrl": "",
+      "logoScale": 1.3,
+      "showPrice": true,
+      "objectives": [
+        "Relationship building",
+        "Thought leadership",
+        "Product demonstration",
+        "Lead generation",
+        "Brand awareness"
+      ],
+      "typeDetails": false,
+      "hideCatalogue": false
+    },
+    "updated_at": "2026-12-22T15:38:37.046+00:00"
   },
   {
     "id": "zurich-ksmw15",
